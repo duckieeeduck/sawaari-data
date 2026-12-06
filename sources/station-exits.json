@@ -1,0 +1,2611 @@
+{
+ "version": 1,
+ "asOf": "2026-10-07",
+ "attribution": "Gates and nearby places: Delhi Metro Rail Corporation station pages (delhimetrorail.com), saved as described in data/exits/SOURCES.md. Places near the Namo Bharat and Meerut Metro stations: names and positions from English Wikipedia articles (en.wikipedia.org), listed in data/exits/ncr/SOURCES.md; the walks are estimates.",
+ "sources": [
+  "DMRC station API, backend.delhimetrorail.com/api/v2/en/station/<code>; snapshots in data/exits/raw",
+  "No OpenStreetMap entrances were added in this build (see data/exits/SOURCES.md)",
+  "English Wikipedia articles (data/exits/ncr/places.json), coordinates read 2026-12-03; no gate list for the Namo Bharat and Meerut Metro stations because the NCRTC station pages could not be read"
+ ],
+ "stations": [
+  {
+   "stationID": "AIIMS",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "AHNR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "APOT",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "ASDM",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "AVIT",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "AJG",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "ATHA",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "APMN",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "AHRM",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "AZU",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "BAPB",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "BKMR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "BUSS",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "BRKR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "BACH",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "BEL",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "BJPU",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "BLSW",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "BKCP",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "BCGN",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "CIPK",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "BURI",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "CTST",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "CHK",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "CWBR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "CHTP",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "CDLI",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "CL",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "GAT",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "PH1",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "DL2",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "DL3",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "DBMR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "DSHP",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "DPCK",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "DACY",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "DLIC",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "DLIG",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "DNBT",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "DKV",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "INA",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "DSG",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "RHW",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "DDSC",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "DM",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "DST",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "DSE",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "DSW",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "DSTN",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "DSFN",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "DSTO",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "DSET",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "DSN",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "DW",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "ESIH",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "EANR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "VENT",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "ECMJ",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "GHEM",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "GTNI",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "GKPR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "GDPI",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "GKEI",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "GNPK",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "GE",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "GTBR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "BIMR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "HNOK",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "HKS",
+   "fetched": "2026-10-07",
+   "source": "https://backend.delhimetrorail.com/api/v2/en/station/HKS",
+   "gates": [
+    {
+     "name": "Gate 4",
+     "dmrcName": "Gate No. 4",
+     "code": "GA4",
+     "landmark": "Kalu Sarai",
+     "stepFree": true,
+     "status": "open"
+    },
+    {
+     "name": "Gate 2",
+     "dmrcName": "Gate No. 2",
+     "code": "GA2",
+     "landmark": "Laxman Public School",
+     "stepFree": false,
+     "status": "open"
+    },
+    {
+     "name": "Gate 1",
+     "dmrcName": "Gate No. 1",
+     "code": "GA1",
+     "landmark": "Outer Ring Road Towards Iit",
+     "stepFree": true,
+     "status": "open"
+    },
+    {
+     "name": "Gate 3",
+     "dmrcName": "Gate No. 3",
+     "code": "GA3",
+     "landmark": "Shri Krishna Chaitanya Mahaprabhu marg",
+     "stepFree": true,
+     "status": "open"
+    }
+   ],
+   "places": [
+    {
+     "name": "Vardhman Mahavir Medical College",
+     "category": "University/College",
+     "group": "Emergency",
+     "walkMin": 20.0,
+     "transitMin": 10.0,
+     "distanceKm": 2.8,
+     "connectedWithMetro": true
+    },
+    {
+     "name": "AIIMS",
+     "category": "Hospital",
+     "group": "Emergency",
+     "walkMin": 20.0,
+     "transitMin": 10.0,
+     "distanceKm": 3.0,
+     "connectedWithMetro": true
+    },
+    {
+     "name": "Sagdarjung Hospital",
+     "category": "Hospital",
+     "group": "Emergency",
+     "walkMin": 20.0,
+     "transitMin": 10.0,
+     "distanceKm": 3.0,
+     "connectedWithMetro": true
+    },
+    {
+     "name": "Hauz Khas Police Station",
+     "category": "Police Station",
+     "group": "Emergency",
+     "walkMin": 5.0,
+     "transitMin": 2.0,
+     "distanceKm": 0.5,
+     "connectedWithMetro": true
+    },
+    {
+     "name": "Deer Park",
+     "category": "Tourist Place",
+     "group": "Tourist Attractions",
+     "walkMin": 30.0,
+     "transitMin": 0.0,
+     "distanceKm": 2.0,
+     "connectedWithMetro": false
+    },
+    {
+     "name": "Hauz Khas Fort",
+     "category": "Tourist Place",
+     "group": "Tourist Attractions",
+     "walkMin": 30.0,
+     "transitMin": 10.0,
+     "distanceKm": 2.5,
+     "connectedWithMetro": false
+    },
+    {
+     "name": "Hauz Khas Village",
+     "category": "Tourist Place",
+     "group": "Tourist Attractions",
+     "walkMin": 30.0,
+     "transitMin": 10.0,
+     "distanceKm": 2.0,
+     "connectedWithMetro": false
+    },
+    {
+     "name": "Hauz Khas Fort",
+     "category": "Tourist Place",
+     "group": "Tourist Attractions",
+     "distanceKm": 2.3,
+     "connectedWithMetro": false
+    },
+    {
+     "name": "Chor Minar",
+     "category": "Tourist Place",
+     "group": "Tourist Attractions",
+     "distanceKm": 0.75,
+     "connectedWithMetro": false
+    },
+    {
+     "name": "Hauz Khas District Park",
+     "category": "Tourist Place",
+     "group": "Tourist Attractions",
+     "distanceKm": 3.9,
+     "connectedWithMetro": false
+    },
+    {
+     "name": "Bagh-I-Alam ka Gumbad",
+     "category": "Tourist Place",
+     "group": "Tourist Attractions",
+     "distanceKm": 2.1,
+     "connectedWithMetro": false
+    },
+    {
+     "name": "Begumpur Mosque",
+     "category": "Tourist Place",
+     "group": "Tourist Attractions",
+     "distanceKm": 0.9,
+     "connectedWithMetro": false
+    },
+    {
+     "name": "Sakri Gumti",
+     "category": "Tourist Place",
+     "group": "Tourist Attractions",
+     "distanceKm": 1.6,
+     "connectedWithMetro": false
+    }
+   ]
+  },
+  {
+   "stationID": "HDNR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "IPE",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "IFOC",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "IIT",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "ITO",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "ILOK",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "IDPT",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "JLNS",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "JFRB",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "JPVE",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "JGPI",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "JAMD",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "JANR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "JPE",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "JPW",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "JGPA",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "JNPH",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "JLA8",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "JLA",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "JW",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "JRMR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "JLML",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "JIEE",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "JB",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "KHCY",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "KIKJ",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "KJMD",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "KN",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "KKDA",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "KKDC",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "KB",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "KG",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "KSHI",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "KP",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "KJKS",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "KM",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "KNR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "KE",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "KHNA",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "KPEN",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "LJPN",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "LLQA",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "LN",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "LKM",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "MGRO",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "PTP",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "MAPR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "SMSM",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "MKPR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "RJNM",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "MVNR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "VNNR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "MDHS",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "MPK",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "MUPR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "MYPI",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "MVE",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "MVP1",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "MMJR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "HCC",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "MDTW",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "METE",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "MNGM",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "MLCD",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "MN",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "MAL",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "MUDK",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "MIAA",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "MIRK",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "NHPC",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "NFGH",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "NNGI",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "NNOI",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "NRSN",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "NAVR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "NWD",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "NCAJ",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "NUEE",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "NP",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "NSHP",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "NAGR",
+   "fetched": "2026-10-07",
+   "source": "https://backend.delhimetrorail.com/api/v2/en/station/NAGR",
+   "gates": [
+    {
+     "name": "Gate 1",
+     "dmrcName": "Gate No. 1",
+     "code": "GA1",
+     "landmark": "East End Appartment, Chilla Gaon, Nagarjun Appartment",
+     "stepFree": false,
+     "status": "open"
+    }
+   ],
+   "places": [
+    {
+     "name": "Dharamshila Hospital",
+     "category": "Hospital",
+     "group": "Emergency",
+     "walkMin": 30.0,
+     "transitMin": 15.0,
+     "distanceKm": 2.5,
+     "connectedWithMetro": false
+    },
+    {
+     "name": "Police Station Mayur Vihar Phase 1",
+     "category": "Police Station",
+     "group": "Emergency",
+     "walkMin": 20.0,
+     "transitMin": 5.0,
+     "distanceKm": 2.0,
+     "connectedWithMetro": false
+    },
+    {
+     "name": "Fire Station Mayur Palace, Mayur Vihar",
+     "category": "Fire Station",
+     "group": "Emergency",
+     "walkMin": 5.0,
+     "transitMin": 2.0,
+     "distanceKm": 0.45,
+     "connectedWithMetro": false
+    },
+    {
+     "name": "Star City Mall",
+     "category": "Mall",
+     "group": "Shopping",
+     "walkMin": 15.0,
+     "transitMin": 7.0,
+     "distanceKm": 1.25,
+     "connectedWithMetro": false
+    }
+   ]
+  },
+  {
+   "stationID": "NDI",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "NV",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "NCC",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "NECC",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "GEC",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "NSFT",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "NSST",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "NSET",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "STFN",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "SFTN",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "SFNN",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "SSON",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "SSTN",
+   "fetched": "2026-10-07",
+   "source": "https://backend.delhimetrorail.com/api/v2/en/station/SSTN",
+   "gates": [
+    {
+     "name": "Gate 2",
+     "dmrcName": "Gate No. 2",
+     "code": "GA2",
+     "landmark": "Towards Noida Sec-63",
+     "stepFree": true,
+     "status": "open"
+    },
+    {
+     "name": "Gate 1",
+     "dmrcName": "Gate No. 1",
+     "code": "GA1",
+     "landmark": "Towards Fortis Hospital",
+     "stepFree": true,
+     "status": "open"
+    }
+   ],
+   "places": [
+    {
+     "name": "Fortis Hospital Sector-62 Noida",
+     "category": "Hospital",
+     "group": "Emergency",
+     "walkMin": 1.0,
+     "transitMin": 0.0,
+     "distanceKm": 0.05,
+     "connectedWithMetro": true
+    },
+    {
+     "name": "DTC Bus Stand",
+     "category": "Bus Stand",
+     "group": "Travel",
+     "walkMin": 7.0,
+     "transitMin": 2.0,
+     "distanceKm": 0.4,
+     "connectedWithMetro": true
+    }
+   ]
+  },
+  {
+   "stationID": "NPPR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "OKBS",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "OKNS",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "OVA",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "OFDB",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "PALM",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "PSPK",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "MIEE",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "PVE",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "PVW",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "PTCK",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "PN",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "PAGI",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "PHVR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "PRA",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "PTVR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "PBGH",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "PBGA",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "PBGW",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "QM",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "RKPM",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "RJBH",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "BVHM",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "RDPK",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "RP",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "RCK",
+   "fetched": "2026-10-07",
+   "source": "https://backend.delhimetrorail.com/api/v2/en/station/RCK",
+   "gates": [
+    {
+     "name": "Gate 8",
+     "dmrcName": "Gate No. 8",
+     "code": "GA8",
+     "landmark": "Radial Road-3, Panchkuian Road , A Block",
+     "stepFree": true,
+     "status": "open"
+    },
+    {
+     "name": "Gate 7",
+     "dmrcName": "Gate No. 7",
+     "code": "GA7",
+     "landmark": "Radial Road -2, Baba Kharak Singh Marg , A Block",
+     "stepFree": true,
+     "status": "open"
+    },
+    {
+     "name": "Gate 6",
+     "dmrcName": "Gate No. 6",
+     "code": "GA6",
+     "landmark": "Radial Road-1, Janpath Road,Palika Bazar",
+     "stepFree": false,
+     "status": "open"
+    },
+    {
+     "name": "Gate 5",
+     "dmrcName": "Gate No. 5",
+     "code": "GA5",
+     "landmark": "Radial Road-1, Janpath Road, F Block",
+     "stepFree": false,
+     "status": "open"
+    },
+    {
+     "name": "Gate 4",
+     "dmrcName": "Gate No. 4",
+     "code": "GA4",
+     "landmark": "E Block, Barakhamba Road, Kasturba Gandhi Road",
+     "stepFree": false,
+     "status": "open"
+    },
+    {
+     "name": "Gate 3",
+     "dmrcName": "Gate No. 3",
+     "code": "GA3",
+     "landmark": "D Block, Carnival Cinema(Odean)",
+     "stepFree": false,
+     "status": "open"
+    },
+    {
+     "name": "Gate 2",
+     "dmrcName": "Gate No. 2",
+     "code": "GA2",
+     "landmark": ", PVR Plaza",
+     "stepFree": true,
+     "status": "open"
+    },
+    {
+     "name": "Gate 1",
+     "dmrcName": "Gate No. 1",
+     "code": "GA1",
+     "landmark": "Radial Road-3, Panchkuian Road , B Block, Minto Road",
+     "stepFree": true,
+     "status": "open"
+    }
+   ],
+   "places": [
+    {
+     "name": "Lady Hardinge Medical College",
+     "category": "Hospital",
+     "group": "Emergency",
+     "walkMin": 12.0,
+     "transitMin": 6.0,
+     "distanceKm": 1.1,
+     "connectedWithMetro": false
+    },
+    {
+     "name": "Connaught Place Police Station",
+     "category": "Police Station",
+     "group": "Emergency",
+     "walkMin": 12.0,
+     "transitMin": 6.0,
+     "distanceKm": 1.1,
+     "connectedWithMetro": false
+    },
+    {
+     "name": "Fire Station Connaught Place",
+     "category": "Fire Station",
+     "group": "Emergency",
+     "walkMin": 10.0,
+     "transitMin": 6.0,
+     "distanceKm": 0.8,
+     "connectedWithMetro": false
+    },
+    {
+     "name": "Palika Bazar",
+     "category": "Market",
+     "group": "Shopping",
+     "walkMin": 1.0,
+     "transitMin": 0.0,
+     "distanceKm": 0.01,
+     "connectedWithMetro": true
+    },
+    {
+     "name": "Connaught Place Market",
+     "category": "Market",
+     "group": "Shopping",
+     "walkMin": 1.0,
+     "transitMin": 0.0,
+     "distanceKm": 0.01,
+     "connectedWithMetro": true
+    },
+    {
+     "name": "Janpath Market",
+     "category": "Market",
+     "group": "Shopping",
+     "walkMin": 3.0,
+     "transitMin": 2.0,
+     "distanceKm": 0.3,
+     "connectedWithMetro": false
+    },
+    {
+     "name": "Museum Of Illusions",
+     "category": "Tourist Place",
+     "group": "Tourist Attractions",
+     "walkMin": 1.0,
+     "transitMin": 0.0,
+     "distanceKm": 0.01,
+     "connectedWithMetro": true
+    },
+    {
+     "name": "Central Park",
+     "category": "Tourist Place",
+     "group": "Tourist Attractions",
+     "walkMin": 1.0,
+     "transitMin": 0.0,
+     "distanceKm": 0.01,
+     "connectedWithMetro": true
+    },
+    {
+     "name": "GURUDWARA BANGLA SAHIB (BABA KHARAG SINGH MARG, CONNAUGHT PLACE)",
+     "category": "Tourist Place",
+     "group": "Tourist Attractions",
+     "distanceKm": 1.0,
+     "connectedWithMetro": false
+    },
+    {
+     "name": "JANTAR MANTAR (SANSAD MARG)",
+     "category": "Tourist Place",
+     "group": "Tourist Attractions",
+     "distanceKm": 1.0,
+     "connectedWithMetro": false
+    },
+    {
+     "name": "PRACHEEN HANUMAN MANDIR (BABA KHARAG SINGH MARG , CONNAUGHT PLACE)",
+     "category": "Tourist Place",
+     "group": "Tourist Attractions",
+     "distanceKm": 0.5,
+     "connectedWithMetro": false
+    },
+    {
+     "name": "SHIVAJI STADIUM  (SHAHEED BHAGAT SINGH MARG)",
+     "category": "Tourist Place",
+     "group": "Tourist Attractions",
+     "distanceKm": 0.5,
+     "connectedWithMetro": false
+    },
+    {
+     "name": "NATIONAL CHARKHA MUSEUM",
+     "category": "Tourist Place",
+     "group": "Tourist Attractions",
+     "distanceKm": 0.1,
+     "connectedWithMetro": false
+    },
+    {
+     "name": "CENTRAL PARK",
+     "category": "Tourist Place",
+     "group": "Tourist Attractions",
+     "distanceKm": 0.0,
+     "connectedWithMetro": false
+    },
+    {
+     "name": "Hanuman Mandir",
+     "category": "Religious Place",
+     "group": "Tourist Attractions",
+     "walkMin": 9.0,
+     "transitMin": 6.0,
+     "distanceKm": 0.75,
+     "connectedWithMetro": false
+    },
+    {
+     "name": "Carnival(Odeon) Cinemas",
+     "category": "Cinema Hall",
+     "group": "Entertainment",
+     "walkMin": 3.0,
+     "transitMin": 0.0,
+     "distanceKm": 0.3,
+     "connectedWithMetro": false
+    },
+    {
+     "name": "PVR Rivoli",
+     "category": "Cinema Hall",
+     "group": "Entertainment",
+     "walkMin": 4.0,
+     "transitMin": 1.0,
+     "distanceKm": 0.4,
+     "connectedWithMetro": false
+    },
+    {
+     "name": "PVR Plaza",
+     "category": "Cinema Hall",
+     "group": "Entertainment",
+     "walkMin": 3.0,
+     "transitMin": 0.0,
+     "distanceKm": 0.3,
+     "connectedWithMetro": true
+    },
+    {
+     "name": "United Coffee House",
+     "category": "Restaurant",
+     "group": "Food",
+     "walkMin": 1.0,
+     "transitMin": 0.0,
+     "distanceKm": 0.01,
+     "connectedWithMetro": true
+    },
+    {
+     "name": "ICICI Bank",
+     "category": "Bank",
+     "group": "Financial Services",
+     "walkMin": 1.0,
+     "transitMin": 0.0,
+     "distanceKm": 0.02,
+     "connectedWithMetro": true
+    },
+    {
+     "name": "Union Bank Of India",
+     "category": "Bank",
+     "group": "Financial Services",
+     "walkMin": 1.0,
+     "transitMin": 0.0,
+     "distanceKm": 0.02,
+     "connectedWithMetro": true
+    },
+    {
+     "name": "LIC Building",
+     "category": "Government Offices",
+     "group": "Financial Services",
+     "walkMin": 3.0,
+     "transitMin": 1.0,
+     "distanceKm": 0.3,
+     "connectedWithMetro": true
+    }
+   ]
+  },
+  {
+   "stationID": "RG",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "RKAM",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "RN",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "RI",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "RHE",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "RISE",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "SABR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "SAKT",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "SPBI",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "NCBC",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "SRAI",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "NIZM",
+   "fetched": "2026-10-07",
+   "source": "https://backend.delhimetrorail.com/api/v2/en/station/NIZM",
+   "gates": [
+    {
+     "name": "Gate 3",
+     "dmrcName": "Gate No. 3",
+     "code": "GA3",
+     "landmark": "Hazrat Nizamuddin Railway Station",
+     "stepFree": true,
+     "status": "open"
+    },
+    {
+     "name": "Gate 2",
+     "dmrcName": "Gate No. 2",
+     "code": "GA2",
+     "landmark": "Hazrat Nizamuddin Railway Station",
+     "stepFree": true,
+     "status": "open"
+    },
+    {
+     "name": "Gate 1",
+     "dmrcName": "Gate No. 1",
+     "code": "GA1",
+     "landmark": "Sarai Kale Khan Bus Stand",
+     "stepFree": false,
+     "status": "open"
+    }
+   ],
+   "places": [
+    {
+     "name": "HAZRAT NIZAMUDDIN RAILWAY STATION",
+     "category": "Railway Station",
+     "group": "Travel",
+     "walkMin": 5.0,
+     "transitMin": 0.0,
+     "distanceKm": 0.25,
+     "connectedWithMetro": false
+    },
+    {
+     "name": "Veer Hakikat Rai Inter State Bus Terminus, Sarai Kale Khan",
+     "category": "Bus Stand",
+     "group": "Travel",
+     "walkMin": 10.0,
+     "transitMin": 0.0,
+     "distanceKm": 0.85,
+     "connectedWithMetro": false
+    },
+    {
+     "name": "Waste To Wonder Park",
+     "category": "Tourist Place",
+     "group": "Tourist Attractions",
+     "walkMin": 10.0,
+     "transitMin": 0.0,
+     "distanceKm": 0.5,
+     "connectedWithMetro": false
+    },
+    {
+     "name": "Humayun'S Tomb",
+     "category": "Tourist Place",
+     "group": "Tourist Attractions",
+     "distanceKm": 6.1,
+     "connectedWithMetro": false
+    },
+    {
+     "name": "Hazrat Nizamuddin Aulia Dargah",
+     "category": "Tourist Place",
+     "group": "Tourist Attractions",
+     "distanceKm": 6.5,
+     "connectedWithMetro": false
+    },
+    {
+     "name": "Gurudwara Damdama Sahib",
+     "category": "Tourist Place",
+     "group": "Tourist Attractions",
+     "distanceKm": 6.9,
+     "connectedWithMetro": false
+    },
+    {
+     "name": "Khan-I- Khanan Tomb",
+     "category": "Tourist Place",
+     "group": "Tourist Attractions",
+     "distanceKm": 7.0,
+     "connectedWithMetro": false
+    }
+   ]
+  },
+  {
+   "stationID": "STVR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "SOJI",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "SRSM",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "STTA",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "SUL",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "S53",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "AIT",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "S55",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "SLAP",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "UDB",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "SP",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "SHD",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "SHDN",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "NBAA",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "SAKP",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "SMBG",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "SKVR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "SHT",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "SHPK",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "SVVR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "SHVP",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "SJSU",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "MVPO",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "SMPK",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "SKRP",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "SVMB",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "SNVH",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "SOOG",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "SOEN",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "SN",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "IWNR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "SLTP",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "PTMD",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "TG",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "IGDA",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "TKBR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "TKLM",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "TN",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "TZI",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "TKPR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "TKDS",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "UNRG",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "UNE",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "UNW",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "VASI",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "VTVR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "VS",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "VNPR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "VW",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "WC",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "YB",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "YMVR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "IICC",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "AQ-S51",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "AQ-S50",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "AQ-S76",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "AQ-S101",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "AQ-S81",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "AQ-NSEZ",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "AQ-S83",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "AQ-S137",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "AQ-S142",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "AQ-S143",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "AQ-S144",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "AQ-S145",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "AQ-S146",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "AQ-S147",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "AQ-S148",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "AQ-KNOWLEDGEPARKII",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "AQ-PARICHOWK",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "AQ-ALPHA1",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "AQ-DELTA1",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "AQ-GNIDAOFFICE",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "AQ-DEPOTSTATION",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "RR-SARAIKALEKHAN",
+   "fetched": "2026-12-03",
+   "source": "ncrtc+wikipedia",
+   "gates": [],
+   "places": [
+    {
+     "name": "Hazrat Nizamuddin Railway Station",
+     "category": "Railway Station",
+     "group": "Travel",
+     "walkMin": 6.0,
+     "distanceKm": 0.384,
+     "lat": 28.58917,
+     "lon": 77.25417,
+     "wikipedia": "Hazrat_Nizamuddin_railway_station"
+    },
+    {
+     "name": "Humayun's Tomb",
+     "category": "Tourist Place",
+     "group": "Tourist Attractions",
+     "walkMin": 14.0,
+     "distanceKm": 0.854,
+     "lat": 28.593278,
+     "lon": 77.250694,
+     "wikipedia": "Humayun's_tomb"
+    },
+    {
+     "name": "Sunder Nursery",
+     "category": "Tourist Place",
+     "group": "Tourist Attractions",
+     "walkMin": 24.0,
+     "distanceKm": 1.51,
+     "lat": 28.596874,
+     "lon": 77.245339,
+     "wikipedia": "Sunder_Nursery"
+    },
+    {
+     "name": "Hazrat Nizamuddin Dargah",
+     "category": "Religious Place",
+     "group": "Tourist Attractions",
+     "walkMin": 26.0,
+     "distanceKm": 1.594,
+     "lat": 28.5914,
+     "lon": 77.24197,
+     "wikipedia": "Hazrat_Nizamuddin_Dargah"
+    },
+    {
+     "name": "Purana Qila",
+     "category": "Tourist Place",
+     "group": "Tourist Attractions",
+     "walkMin": 42.0,
+     "distanceKm": 2.63,
+     "lat": 28.60944,
+     "lon": 77.24417,
+     "wikipedia": "Purana_Qila"
+    }
+   ]
+  },
+  {
+   "stationID": "RR-NEWASHOKNAGAR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "RR-ANANDVIHAR",
+   "fetched": "2026-12-03",
+   "source": "ncrtc+wikipedia",
+   "gates": [],
+   "places": [
+    {
+     "name": "Anand Vihar ISBT",
+     "category": "Bus Stand",
+     "group": "Travel",
+     "walkMin": 1.0,
+     "distanceKm": 0.066,
+     "lat": 28.64722,
+     "lon": 77.31611,
+     "wikipedia": "Swami_Vivekanand_Inter_State_Bus_Terminus"
+    },
+    {
+     "name": "Anand Vihar Terminal Railway Station",
+     "category": "Railway Station",
+     "group": "Travel",
+     "walkMin": 6.0,
+     "distanceKm": 0.393,
+     "lat": 28.650775,
+     "lon": 77.3152389,
+     "wikipedia": "Anand_Vihar_Terminal_railway_station"
+    }
+   ]
+  },
+  {
+   "stationID": "RR-SAHIBABAD",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "RR-GHAZIABAD",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "RR-GULDHAR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "RR-DUHAI",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "RR-DUHAIDEPOT",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "RR-MURADNAGAR",
+   "fetched": "2026-12-03",
+   "source": "ncrtc+wikipedia",
+   "gates": [],
+   "places": [
+    {
+     "name": "Muradnagar Railway Station",
+     "category": "Railway Station",
+     "group": "Travel",
+     "walkMin": 20.0,
+     "distanceKm": 1.226,
+     "lat": 28.75971,
+     "lon": 77.507484,
+     "wikipedia": "Muradnagar_railway_station"
+    }
+   ]
+  },
+  {
+   "stationID": "RR-MODINAGARSOUTH",
+   "fetched": "2026-12-03",
+   "source": "ncrtc+wikipedia",
+   "gates": [],
+   "places": [
+    {
+     "name": "Sikri Mata Temple",
+     "category": "Religious Place",
+     "group": "Tourist Attractions",
+     "walkMin": 22.0,
+     "distanceKm": 1.344,
+     "lat": 28.81444,
+     "lon": 77.57,
+     "wikipedia": "Sikri_Mata_Temple"
+    },
+    {
+     "name": "Modinagar Railway Station",
+     "category": "Railway Station",
+     "group": "Travel",
+     "walkMin": 31.0,
+     "distanceKm": 1.924,
+     "lat": 28.8285,
+     "lon": 77.5722,
+     "wikipedia": "Modinagar_railway_station"
+    }
+   ]
+  },
+  {
+   "stationID": "RR-MODINAGARNORTH",
+   "fetched": "2026-12-03",
+   "source": "ncrtc+wikipedia",
+   "gates": [],
+   "places": [
+    {
+     "name": "Modinagar Railway Station",
+     "category": "Railway Station",
+     "group": "Travel",
+     "walkMin": 32.0,
+     "distanceKm": 1.981,
+     "lat": 28.8285,
+     "lon": 77.5722,
+     "wikipedia": "Modinagar_railway_station"
+    }
+   ]
+  },
+  {
+   "stationID": "RR-MEERUTSOUTH",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "RR-SHATABDINAGAR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "RR-BEGUMPUL",
+   "fetched": "2026-12-03",
+   "source": "ncrtc+wikipedia",
+   "gates": [],
+   "places": [
+    {
+     "name": "Meerut College",
+     "category": "University/College",
+     "group": "Education",
+     "walkMin": 16.0,
+     "distanceKm": 0.975,
+     "lat": 28.9933,
+     "lon": 77.7148,
+     "wikipedia": "Meerut_College"
+    },
+    {
+     "name": "St. John's Church, Meerut",
+     "category": "Religious Place",
+     "group": "Tourist Attractions",
+     "walkMin": 29.0,
+     "distanceKm": 1.796,
+     "lat": 29.012625,
+     "lon": 77.708895,
+     "wikipedia": "St._John's_Church,_Meerut"
+    },
+    {
+     "name": "Meerut Cantt Railway Station",
+     "category": "Railway Station",
+     "group": "Travel",
+     "walkMin": 46.0,
+     "distanceKm": 2.84,
+     "lat": 29.016323,
+     "lon": 77.686832,
+     "wikipedia": "Meerut_Cantt_railway_station"
+    }
+   ]
+  },
+  {
+   "stationID": "RR-MODIPURAM",
+   "fetched": "2026-12-03",
+   "source": "ncrtc+wikipedia",
+   "gates": [],
+   "places": [
+    {
+     "name": "Sardar Vallabhbhai Patel University of Agriculture and Technology",
+     "category": "University/College",
+     "group": "Education",
+     "walkMin": 29.0,
+     "distanceKm": 1.796,
+     "lat": 29.0850311,
+     "lon": 77.6974459,
+     "wikipedia": "Sardar_Vallabh_Bhai_Patel_University_of_Agriculture_and_Technology"
+    }
+   ]
+  },
+  {
+   "stationID": "MM-PARTAPUR",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "MM-RITHANI",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "MM-BRAHMAPURI",
+   "fetched": "2026-12-03",
+   "source": "ncrtc+wikipedia",
+   "gates": [],
+   "places": [
+    {
+     "name": "Meerut City Junction Railway Station",
+     "category": "Railway Station",
+     "group": "Travel",
+     "walkMin": 36.0,
+     "distanceKm": 2.232,
+     "lat": 28.9787,
+     "lon": 77.6755,
+     "wikipedia": "Meerut_City_Junction_railway_station"
+    }
+   ]
+  },
+  {
+   "stationID": "MM-MEERUTCENTRAL",
+   "fetched": "2026-12-03",
+   "source": "ncrtc+wikipedia",
+   "gates": [],
+   "places": [
+    {
+     "name": "Meerut City Junction Railway Station",
+     "category": "Railway Station",
+     "group": "Travel",
+     "walkMin": 26.0,
+     "distanceKm": 1.603,
+     "lat": 28.9787,
+     "lon": 77.6755,
+     "wikipedia": "Meerut_City_Junction_railway_station"
+    }
+   ]
+  },
+  {
+   "stationID": "MM-BHAINSALI",
+   "fetched": "2026-12-03",
+   "source": "ncrtc+wikipedia",
+   "gates": [],
+   "places": [
+    {
+     "name": "Meerut College",
+     "category": "University/College",
+     "group": "Education",
+     "walkMin": 24.0,
+     "distanceKm": 1.524,
+     "lat": 28.9933,
+     "lon": 77.7148,
+     "wikipedia": "Meerut_College"
+    },
+    {
+     "name": "Meerut City Junction Railway Station",
+     "category": "Railway Station",
+     "group": "Travel",
+     "walkMin": 42.0,
+     "distanceKm": 2.629,
+     "lat": 28.9787,
+     "lon": 77.6755,
+     "wikipedia": "Meerut_City_Junction_railway_station"
+    },
+    {
+     "name": "St. John's Church, Meerut",
+     "category": "Religious Place",
+     "group": "Tourist Attractions",
+     "walkMin": 46.0,
+     "distanceKm": 2.852,
+     "lat": 29.012625,
+     "lon": 77.708895,
+     "wikipedia": "St._John's_Church,_Meerut"
+    }
+   ]
+  },
+  {
+   "stationID": "MM-MESCOLONY",
+   "fetched": "2026-12-03",
+   "source": "ncrtc+wikipedia",
+   "gates": [],
+   "places": [
+    {
+     "name": "St. John's Church, Meerut",
+     "category": "Religious Place",
+     "group": "Tourist Attractions",
+     "walkMin": 9.0,
+     "distanceKm": 0.563,
+     "lat": 29.012625,
+     "lon": 77.708895,
+     "wikipedia": "St._John's_Church,_Meerut"
+    },
+    {
+     "name": "Meerut Cantt Railway Station",
+     "category": "Railway Station",
+     "group": "Travel",
+     "walkMin": 28.0,
+     "distanceKm": 1.723,
+     "lat": 29.016323,
+     "lon": 77.686832,
+     "wikipedia": "Meerut_Cantt_railway_station"
+    },
+    {
+     "name": "Meerut College",
+     "category": "University/College",
+     "group": "Education",
+     "walkMin": 43.0,
+     "distanceKm": 2.711,
+     "lat": 28.9933,
+     "lon": 77.7148,
+     "wikipedia": "Meerut_College"
+    }
+   ]
+  },
+  {
+   "stationID": "MM-DAURLI",
+   "source": "none",
+   "gates": [],
+   "places": []
+  },
+  {
+   "stationID": "MM-MEERUTNORTH",
+   "source": "none",
+   "gates": [],
+   "places": []
+  }
+ ]
+}

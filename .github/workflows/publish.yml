@@ -1,0 +1,56 @@
+name: Publish data pack
+on:
+  push:
+    branches: [main]
+    paths: ["sources/**"]
+  workflow_dispatch:
+    inputs:
+      summary:
+        description: "One English line shown to riders (optional)"
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install cryptography==44.0.0
+      - name: Build and sign
+        env:
+          DATAPACK_KEY: ${{ secrets.DATAPACK_KEY }}
+          SUMMARY: ${{ github.event.inputs.summary }}
+        run: |
+          set -euo pipefail
+          test -n "$DATAPACK_KEY" || { echo "DATAPACK_KEY secret is missing"; exit 1; }
+          umask 077
+          printf '%s\n' "$DATAPACK_KEY" > "$RUNNER_TEMP/key.pem"
+          prev_args=()
+          base=$(python3 -c "import json;print(json.load(open('sources/network.json')).get('dataVersion') or 0)")
+          next=$((base + 1))
+          if [ -f datapack.json ]; then
+            prev_args=(--previous datapack.json)
+            last=$(python3 -c "import json,base64;e=json.load(open('datapack.json'));print(json.loads(base64.b64decode(e['manifest']))['dataVersion'])")
+            if [ "$last" -ge "$next" ]; then next=$((last + 1)); fi
+          fi
+          summary_args=()
+          if [ -n "${SUMMARY:-}" ]; then summary_args=(--summary "$SUMMARY"); fi
+          python3 -I scripts/build_data_pack.py --network sources/network.json \
+            --exits sources/station-exits.json --tripozo sources/tripozo-names.json --hours sources/hours.json \
+            "${prev_args[@]}" --data-version "$next" --date "$(date -u +%F)" \
+            --key "$RUNNER_TEMP/key.pem" --key-id k1 --out datapack.next.json "${summary_args[@]}"
+          rm -f "$RUNNER_TEMP/key.pem"
+          mv datapack.next.json datapack.json
+      - name: Commit
+        run: |
+          git config user.name "sawaari-data publish"
+          git config user.email "actions@users.noreply.github.com"
+          git add datapack.json
+          git diff --cached --quiet || git commit -m "Data pack $(date -u +%F)"
+          git push

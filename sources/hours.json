@@ -1,0 +1,45 @@
+{
+  "asOf": "2026-11-15",
+  "source": "Same values as MetroCore ServiceHours (DMRC revised last train timings 2026; Sunday start rule from 25 Aug 2024; special days provisional). Edit here when DMRC announces changed hours, then build a pack.",
+  "lastFromTerminal": {
+    "RED": "23:00",
+    "YEL": "23:00",
+    "BLU": "22:50",
+    "GRN": "22:45",
+    "VIO": "23:00",
+    "PNK": "22:40",
+    "MAG": "22:50",
+    "GRY": "23:00",
+    "AIR": "23:15",
+    "RAP": "22:30"
+  },
+  "firstWeekday": {
+    "AIR": "04:45"
+  },
+  "defaultFirstWeekday": "05:50",
+  "firstSunday": {
+    "PNK": "07:00",
+    "MAG": "07:00",
+    "GRY": "07:00",
+    "AIR": "04:45"
+  },
+  "defaultFirstSunday": "06:00",
+  "specials": {
+    "2026-11-08": {
+      "name": "Diwali",
+      "lastAt": "22:00"
+    },
+    "2027-01-26": {
+      "name": "Republic Day",
+      "startsAt": "03:00"
+    },
+    "2027-03-22": {
+      "name": "Holi",
+      "startsAt": "14:30"
+    },
+    "2027-08-15": {
+      "name": "Independence Day",
+      "startsAt": "04:00"
+    }
+  }
+}
