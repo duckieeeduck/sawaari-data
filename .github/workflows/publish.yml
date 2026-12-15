@@ -1,4 +1,7 @@
 name: Publish data pack
+# One run writes two signed packs with the same dataVersion and key:
+#   datapack.json    Delhi only. Read by Sawaari 1.2.x and older. Never carries a city file (older apps refuse an unknown file name).
+#   datapack-2.json  Delhi plus the city files in sources/cities/ and the per-city on/off map. Read by Sawaari 1.5.
 on:
   push:
     branches: [main]
@@ -7,6 +10,15 @@ on:
     inputs:
       summary:
         description: "One English line shown to riders (optional)"
+        required: false
+      enable_city:
+        description: "Switch a city on for everyone, comma separated: mumbai,bengaluru,hyderabad,chennai,kolkata (optional)"
+        required: false
+      disable_city:
+        description: "Switch a city off for everyone (optional). Takes effect at the next app launch after the pack installs"
+        required: false
+      drop_city:
+        description: "Stop publishing a city file (optional). Also list the city in disable_city, and delete sources/cities/<city>.json"
         required: false
 permissions:
   contents: write
@@ -22,10 +34,35 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install cryptography==44.0.0
+
+      # OWNER: add the city gate before signing once the private MetroCore repo can be checked out here. The city
+      # files must pass `swift test --filter "GateTests|CityIntegrityTests"` (every <City>GateTests class) before a
+      # pack is signed; the steps and their open points are in README.md, "City gate before signing". Left commented
+      # on purpose: this repo has no MetroCore checkout and no token for the private repo.
+      #
+      # - uses: actions/checkout@v4
+      #   with:
+      #     repository: duckieeeduck/DMRC          # OWNER: confirm the repository name
+      #     token: ${{ secrets.METROCORE_READ }}    # OWNER: a read-only token for that one repository
+      #     path: metrocore-src
+      #     ref: v1.5                               # OWNER: the branch or tag whose gate rules apply
+      # - name: City gate
+      #   run: |
+      #     set -euo pipefail
+      #     for file in sources/cities/*.json; do
+      #       city=$(basename "$file" .json)
+      #       mkdir -p "metrocore-src/MetroCore/Sources/MetroCore/Resources/cities/$city"
+      #       cp "$file" "metrocore-src/MetroCore/Sources/MetroCore/Resources/cities/$city/network.json"
+      #     done
+      #     swift test --package-path metrocore-src/MetroCore --filter "GateTests|CityIntegrityTests"
+
       - name: Build and sign
         env:
           DATAPACK_KEY: ${{ secrets.DATAPACK_KEY }}
           SUMMARY: ${{ github.event.inputs.summary }}
+          ENABLE_CITY: ${{ github.event.inputs.enable_city }}
+          DISABLE_CITY: ${{ github.event.inputs.disable_city }}
+          DROP_CITY: ${{ github.event.inputs.drop_city }}
         run: |
           set -euo pipefail
           test -n "$DATAPACK_KEY" || { echo "DATAPACK_KEY secret is missing"; exit 1; }
@@ -34,23 +71,54 @@ jobs:
           prev_args=()
           base=$(python3 -c "import json;print(json.load(open('sources/network.json')).get('dataVersion') or 0)")
           next=$((base + 1))
-          if [ -f datapack.json ]; then
-            prev_args=(--previous datapack.json)
-            last=$(python3 -c "import json,base64;e=json.load(open('datapack.json'));print(json.loads(base64.b64decode(e['manifest']))['dataVersion'])")
-            if [ "$last" -ge "$next" ]; then next=$((last + 1)); fi
-          fi
+          # The city pack is the better --previous (it carries the city files and switches); the Delhi-only pack
+          # is used on the first run after this workflow was upgraded.
+          for previous in datapack-2.json datapack.json; do
+            if [ -f "$previous" ]; then
+              prev_args=(--previous "$previous")
+              break
+            fi
+          done
+          for existing in datapack-2.json datapack.json; do
+            if [ -f "$existing" ]; then
+              last=$(python3 -c "import json,base64,sys;e=json.load(open(sys.argv[1]));print(json.loads(base64.b64decode(e['manifest']))['dataVersion'])" "$existing")
+              if [ "$last" -ge "$next" ]; then next=$((last + 1)); fi
+            fi
+          done
           summary_args=()
           if [ -n "${SUMMARY:-}" ]; then summary_args=(--summary "$SUMMARY"); fi
+          city_args=()
+          if [ -d sources/cities ]; then
+            for file in sources/cities/*.json; do
+              [ -e "$file" ] || continue
+              city_args+=(--city "$(basename "$file" .json)=$file")
+            done
+          fi
+          IFS=',' read -r -a enable <<< "${ENABLE_CITY:-}"
+          IFS=',' read -r -a disable <<< "${DISABLE_CITY:-}"
+          IFS=',' read -r -a drop <<< "${DROP_CITY:-}"
+          for name in "${enable[@]}"; do
+            if [ -n "${name// /}" ]; then city_args+=(--enable-city "${name// /}"); fi
+          done
+          for name in "${disable[@]}"; do
+            if [ -n "${name// /}" ]; then city_args+=(--disable-city "${name// /}"); fi
+          done
+          for name in "${drop[@]}"; do
+            if [ -n "${name// /}" ]; then city_args+=(--drop-city "${name// /}"); fi
+          done
           python3 -I scripts/build_data_pack.py --network sources/network.json \
             --exits sources/station-exits.json --tripozo sources/tripozo-names.json --hours sources/hours.json \
             "${prev_args[@]}" --data-version "$next" --date "$(date -u +%F)" \
-            --key "$RUNNER_TEMP/key.pem" --key-id k1 --out datapack.next.json "${summary_args[@]}"
+            --key "$RUNNER_TEMP/key.pem" --key-id k1 \
+            --out datapack-2.next.json --legacy-out datapack.next.json \
+            "${city_args[@]}" "${summary_args[@]}"
           rm -f "$RUNNER_TEMP/key.pem"
+          mv datapack-2.next.json datapack-2.json
           mv datapack.next.json datapack.json
       - name: Commit
         run: |
           git config user.name "sawaari-data publish"
           git config user.email "actions@users.noreply.github.com"
-          git add datapack.json
+          git add datapack.json datapack-2.json
           git diff --cached --quiet || git commit -m "Data pack $(date -u +%F)"
           git push
