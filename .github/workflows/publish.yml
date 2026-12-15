@@ -27,6 +27,9 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
+    # Only the default branch publishes. The push trigger already filters on main; this also stops a manual run
+    # (workflow_dispatch) picked on another branch from signing with the secret.
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
